@@ -1,0 +1,30 @@
+Play Nexus Mashup Lab — Mix Plan
+==================================================
+Plan score: 0.95
+Segments: 25
+
+1. Da Hool - meet her at the Loveparade -  Official Video (HQ).mp3 | 11.1s–40.8s (29.7s) | BPM 129.2 | B major | fade | vocal_overlay | intro
+2. Da Hool - meet her at the Loveparade -  Official Video (HQ).mp3 | 5.2s–34.9s (29.7s) | BPM 129.2 | B major | echo | drop_mash | intro
+3. Da Hool - meet her at the Loveparade -  Official Video (HQ).mp3 | 11.1s–40.8s (29.7s) | BPM 129.2 | B major | fade | drop_mash | intro
+4. Da Hool - meet her at the Loveparade -  Official Video (HQ).mp3 | 5.2s–34.9s (29.7s) | BPM 129.2 | B major | filter_sweep | vocal_overlay | intro
+5. Da Hool - meet her at the Loveparade -  Official Video (HQ).mp3 | 100.2s–129.9s (29.7s) | BPM 129.2 | B major | echo | vocal_overlay | build
+6. Alice Deejay - Better Off Alone (Official Video).mp3 | 105.7s–134.0s (28.2s) | BPM 136.0 | E major | filter_sweep | full_transition | build
+7. Da Hool - meet her at the Loveparade -  Official Video (HQ).mp3 | 55.6s–85.4s (29.7s) | BPM 129.2 | B major | echo | drop_mash | build
+8. Alice Deejay - Better Off Alone (Official Video).mp3 | 67.2s–95.4s (28.2s) | BPM 136.0 | E major | fade | drop_mash | build
+9. Da Hool - meet her at the Loveparade -  Official Video (HQ).mp3 | 55.6s–85.4s (29.7s) | BPM 129.2 | B major | echo | vocal_overlay | build
+10. Alice Deejay - Better Off Alone (Official Video).mp3 | 67.2s–95.4s (28.2s) | BPM 136.0 | E major | echo | vocal_overlay | build
+11. Da Hool - meet her at the Loveparade -  Official Video (HQ).mp3 | 100.2s–129.9s (29.7s) | BPM 129.2 | B major | fade | full_transition | build
+12. Alice Deejay - Better Off Alone (Official Video).mp3 | 120.2s–148.4s (28.2s) | BPM 136.0 | E major | filter_sweep | vocal_overlay | build
+13. Da Hool - meet her at the Loveparade -  Official Video (HQ).mp3 | 85.6s–115.4s (29.7s) | BPM 129.2 | B major | echo | drop_mash | peak
+14. Alice Deejay - Better Off Alone (Official Video).mp3 | 77.7s–105.9s (28.2s) | BPM 136.0 | E major | filter_sweep | full_transition | peak
+15. Alice Deejay - Better Off Alone (Official Video).mp3 | 67.2s–95.4s (28.2s) | BPM 136.0 | E major | fade | full_transition | peak
+16. Alice Deejay - Better Off Alone (Official Video).mp3 | 77.7s–105.9s (28.2s) | BPM 136.0 | E major | filter_sweep | vocal_overlay | peak
+17. Alice Deejay - Better Off Alone (Official Video).mp3 | 134.2s–162.4s (28.2s) | BPM 136.0 | E major | echo | vocal_overlay | peak
+18. Alice Deejay - Better Off Alone (Official Video).mp3 | 134.2s–162.4s (28.2s) | BPM 136.0 | E major | filter_sweep | full_transition | peak
+19. Alice Deejay - Better Off Alone (Official Video).mp3 | 120.2s–148.4s (28.2s) | BPM 136.0 | E major | fade | vocal_overlay | peak
+20. Alice Deejay - Better Off Alone (Official Video).mp3 | 21.2s–49.4s (28.2s) | BPM 136.0 | E major | fade | full_transition | release
+21. Da Hool - meet her at the Loveparade -  Official Video (HQ).mp3 | 26.1s–55.8s (29.7s) | BPM 129.2 | B major | filter_sweep | full_transition | release
+22. Da Hool - meet her at the Loveparade -  Official Video (HQ).mp3 | 26.1s–55.8s (29.7s) | BPM 129.2 | B major | fade | vocal_overlay | release
+23. Da Hool - meet her at the Loveparade -  Official Video (HQ).mp3 | 26.1s–55.8s (29.7s) | BPM 129.2 | B major | fade | full_transition | release
+24. Da Hool - meet her at the Loveparade -  Official Video (HQ).mp3 | 130.0s–159.7s (29.7s) | BPM 129.2 | B major | fade | full_transition | outro
+25. Da Hool - meet her at the Loveparade -  Official Video (HQ).mp3 | 130.0s–159.7s (29.7s) | BPM 129.2 | B major | filter_sweep | vocal_overlay | outro

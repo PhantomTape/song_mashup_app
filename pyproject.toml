@@ -1,0 +1,27 @@
+[tool.poetry]
+name = "play-nexus-mashup-lab"
+version = "1.0.0"
+description = "Play Nexus Mashup Lab - auto-generating DJ mashups."
+authors = ["Play Nexus <dev@playnexus.local>"]
+readme = "README.md"
+packages = [{ include = "core" }, { include = "ui" }]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+librosa = "^0.10.2"
+pydub = "^0.25.1"
+pyqt5 = "^5.15.10"
+numpy = "^1.26.4"
+scipy = "^1.11.4"
+scikit-learn = "^1.4.2"
+ffmpeg-python = "^0.2.0"
+soundfile = "^0.12.1"
+demucs = "^4.0.1"
+torch = "^2.4.1"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.2.1"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

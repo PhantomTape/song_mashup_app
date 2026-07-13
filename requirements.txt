@@ -1,0 +1,11 @@
+librosa
+pydub
+pyqt5
+numpy
+scipy
+scikit-learn
+ffmpeg-python
+pytest
+soundfile
+demucs
+torch

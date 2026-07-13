@@ -1,0 +1,34 @@
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs and local configuration
+*.log
+.env
+.env.*
+!.env.example
+*.local
+
+# Archives and generated output
+*.zip
+*.rar
+*.7z
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+dist/
+build/
+*.egg-info/
